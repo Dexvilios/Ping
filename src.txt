@@ -1,1 +1,2 @@
 https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/refs/heads/main/output/verified.yaml
+https://raw.githubusercontent.com/jagger235711/V2rayCollector/refs/heads/main/results/mixed_tested.txt
