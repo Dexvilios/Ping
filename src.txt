@@ -9,3 +9,5 @@ https://raw.githubusercontent.com/dongchengjie/airport/refs/heads/main/subs/merg
 https://raw.githubusercontent.com/dongchengjie/airport/refs/heads/main/subs/merged/tested_within_socks5.yaml
 https://raw.githubusercontent.com/dongchengjie/airport/refs/heads/main/subs/merged/tested_within_tuic.yaml
 https://raw.githubusercontent.com/dongchengjie/airport/refs/heads/main/subs/merged/tested_within_wireguard.yaml
+https://raw.githubusercontent.com/10Dream/VpnClashFaCollector/refs/heads/main/sub/tested/speed_passed.txt
+https://raw.githubusercontent.com/10Dream/VpnClashFaCollector/refs/heads/main/sub/tested/ping_passed.txt
